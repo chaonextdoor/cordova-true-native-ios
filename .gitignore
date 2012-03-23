@@ -14,3 +14,5 @@ spec/javascripts/*.js
 .AppleDouble
 .DS_Store
 ._*
+config.bat
+node_modules
